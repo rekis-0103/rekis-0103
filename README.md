@@ -84,7 +84,7 @@ Currently, I'm actively expanding my skill set into **cross-platform mobile app 
     <tr>
       <td align="center">
         <p><b>💻 Programming Languages</b></p>
-        <img src="https://skillicons.dev/icons?i=python,go,cpp,java&theme=dark" alt="Programming Languages" />
+        <img src="https://skillicons.dev/icons?i=python,go,cpp,java,c&theme=dark" alt="Programming Languages" />
       </td>
     </tr>
     <tr>
