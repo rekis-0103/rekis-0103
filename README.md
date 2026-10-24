@@ -90,7 +90,7 @@ Currently, I'm actively expanding my skill set into **cross-platform mobile app 
     <tr>
       <td align="center">
         <p><b>🧰 Developer Tools & Environment</b></p>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman&theme=dark" alt="Tools & Environment" />
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,docker&theme=dark" alt="Tools & Environment" />
       </td>
     </tr>
   </table>
