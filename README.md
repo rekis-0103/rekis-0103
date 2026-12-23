@@ -81,19 +81,48 @@ Hi, I'm **Rekis** (Rekishii Lucy) — an Informatics student at **President Univ
 
 ### Tech Stack
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cphp%2Cpython%2Cjs%2Claravel%2Creact%2Cnextjs&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cphp%2Cpython%2Cjs%2Claravel%2Creact%2Cnextjs&theme=light" />
-    <img src="https://skillicons.dev/icons?i=go,ts,php,python,js,laravel,react,nextjs&theme=dark" alt="Languages and Frameworks" />
-  </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Ctailwind%2Cvite%2Cpostgres%2Cmysql%2Cdocker%2Clinux%2Cgit&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Ctailwind%2Cvite%2Cpostgres%2Cmysql%2Cdocker%2Clinux%2Cgit&theme=light" />
-    <img src="https://skillicons.dev/icons?i=fastapi,tailwind,vite,postgres,mysql,docker,linux,git&theme=dark" alt="Tools and Infrastructure" />
-  </picture>
-</div>
+<table width="100%">
+  <tr>
+    <td width="26%"><b>Languages</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cjs%2Cphp%2Cpython&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cjs%2Cphp%2Cpython&theme=light" />
+        <img src="https://skillicons.dev/icons?i=go,ts,js,php,python&theme=dark" alt="Languages" height="40" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cvite&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cvite&theme=light" />
+        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="Frontend" height="40" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend &amp; Databases</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Cfastapi%2Cpostgres%2Cmysql&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=laravel%2Cfastapi%2Cpostgres%2Cmysql&theme=light" />
+        <img src="https://skillicons.dev/icons?i=laravel,fastapi,postgres,mysql&theme=dark" alt="Backend and Databases" height="40" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools &amp; Infrastructure</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Cgit%2Cgithub&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Cgit%2Cgithub&theme=light" />
+        <img src="https://skillicons.dev/icons?i=docker,linux,git,github&theme=dark" alt="Tools and Infrastructure" height="40" />
+      </picture>
+    </td>
+  </tr>
+</table>
 
 ---
 
