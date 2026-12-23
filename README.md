@@ -83,14 +83,14 @@ Hi, I'm **Rekis** (Rekishii Lucy) — an Informatics student at **President Univ
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,ts,php,python,js,laravel,react,nextjs&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,ts,php,python,js,laravel,react,nextjs&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cphp%2Cpython%2Cjs%2Claravel%2Creact%2Cnextjs&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cphp%2Cpython%2Cjs%2Claravel%2Creact%2Cnextjs&theme=light" />
     <img src="https://skillicons.dev/icons?i=go,ts,php,python,js,laravel,react,nextjs&theme=dark" alt="Languages and Frameworks" />
   </picture>
   <br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,tailwind,vite,postgres,mysql,docker,linux,git&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,tailwind,vite,postgres,mysql,docker,linux,git&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Ctailwind%2Cvite%2Cpostgres%2Cmysql%2Cdocker%2Clinux%2Cgit&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Ctailwind%2Cvite%2Cpostgres%2Cmysql%2Cdocker%2Clinux%2Cgit&theme=light" />
     <img src="https://skillicons.dev/icons?i=fastapi,tailwind,vite,postgres,mysql,docker,linux,git&theme=dark" alt="Tools and Infrastructure" />
   </picture>
 </div>
