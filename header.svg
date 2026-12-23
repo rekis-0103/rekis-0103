@@ -1,147 +1,141 @@
-<svg width="100%" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" height="192" viewBox="0 0 880 192" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Background Gradient -->
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0E17"/>
-      <stop offset="50%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11161F"/>
+      <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
 
-    <!-- Ambient Glows -->
-    <radialGradient id="glowLeft" cx="15%" cy="30%" r="55%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowRight" cx="85%" cy="40%" r="50%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.3"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    <radialGradient id="softGlow" cx="85%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Wave Gradients -->
-    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.3"/>
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.2"/>
-    </linearGradient>
-    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#C084FC"/>
+    <linearGradient id="markBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0.8"/>
     </linearGradient>
 
-    <!-- Title Gradient -->
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="60%" stop-color="#E0F2FE"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#30363D" fill-opacity="0.65"/>
+    </pattern>
 
-    <!-- Badge Background -->
-    <linearGradient id="badgeBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.9"/>
+    <linearGradient id="dotFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.9"/>
     </linearGradient>
-
-    <!-- Drop Shadow Filter -->
-    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.5"/>
-    </filter>
+    <mask id="dotMask">
+      <rect width="880" height="192" fill="url(#dotFade)"/>
+    </mask>
   </defs>
 
   <style>
-    .title-text {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-      font-weight: 800;
-      font-size: 38px;
-      fill: url(#titleGrad);
-      letter-spacing: -0.5px;
-    }
-    .subtitle-text {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-      font-weight: 500;
-      font-size: 15px;
-      fill: #94A3B8;
-      letter-spacing: 0.2px;
-    }
-    .status-text {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-      font-weight: 600;
-      font-size: 11px;
-      fill: #34D399;
-      letter-spacing: 1px;
-    }
-    .chip-text {
-      font-family: 'JetBrains Mono', 'Fira Code', monospace;
-      font-weight: 600;
-      font-size: 12px;
-      fill: #E2E8F0;
-    }
-    .code-symbol {
-      font-family: 'JetBrains Mono', 'Fira Code', monospace;
-      font-size: 12px;
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 32px;
       font-weight: 700;
+      fill: #F0F6FC;
+      letter-spacing: -0.6px;
+    }
+    .handle {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 500;
+      fill: #8B949E;
+    }
+    .role {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      font-weight: 500;
+      fill: #C9D1D9;
+    }
+    .bio {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 13.5px;
+      font-weight: 400;
+      fill: #8B949E;
+    }
+    .pill-text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 11.5px;
+      font-weight: 500;
+      fill: #C9D1D9;
+    }
+    .link-text {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      fill: #58A6FF;
+    }
+    .loc-text {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 400;
+      fill: #8B949E;
+    }
+    .monogram {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      fill: #F0F6FC;
     }
   </style>
 
-  <!-- Base Card with Rounded Corners & Outer Border -->
-  <rect width="850" height="220" rx="14" fill="url(#bgGrad)"/>
-  <rect width="850" height="220" rx="14" fill="url(#glowLeft)"/>
-  <rect width="850" height="220" rx="14" fill="url(#glowRight)"/>
-  <rect x="0.5" y="0.5" width="849" height="219" rx="13.5" stroke="#334155" stroke-width="1" stroke-opacity="0.6"/>
+  <!-- Main Card -->
+  <rect x="0.5" y="0.5" width="879" height="191" rx="14" fill="url(#bgDark)" stroke="#21262D" stroke-width="1"/>
+  <rect width="880" height="192" rx="14" fill="url(#dotGrid)" mask="url(#dotMask)"/>
+  <rect width="880" height="192" rx="14" fill="url(#softGlow)"/>
 
-  <!-- Decorative Wave 1 (Soft Depth) -->
-  <path d="M0 160 C180 130, 320 185, 520 150 C680 120, 750 170, 850 145 L850 220 L0 220 Z" fill="url(#waveGrad1)"/>
+  <!-- Left Content -->
+  <g transform="translate(40, 0)">
+    <text x="0" y="64" class="name">Rekishii Lucy</text>
 
-  <!-- Decorative Wave 2 (Sharp Contrast) -->
-  <path d="M0 180 C200 155, 360 200, 560 170 C700 145, 780 185, 850 165 L850 220 L0 220 Z" fill="#0B1120" fill-opacity="0.9"/>
-
-  <!-- Glowing Wave Top Line -->
-  <path d="M0 180 C200 155, 360 200, 560 170 C700 145, 780 185, 850 165" stroke="url(#waveGrad2)" stroke-width="2" fill="none" opacity="0.85"/>
-
-  <!-- Status Pill (Top Left) -->
-  <g transform="translate(42, 28)">
-    <rect width="168" height="24" rx="12" fill="#064E3B" fill-opacity="0.5" stroke="#059669" stroke-width="1" stroke-opacity="0.6"/>
-    <circle cx="15" cy="12" r="4" fill="#34D399"/>
-    <text x="26" y="16" class="status-text">LEARNING &amp; BUILDING</text>
-  </g>
-
-  <!-- Main Headline -->
-  <g transform="translate(42, 95)">
-    <text x="0" y="0" class="title-text">Hi there, I'm Rekis 👋</text>
-  </g>
-
-  <!-- Subheading & Tagline -->
-  <g transform="translate(42, 126)">
-    <text x="0" y="0" class="subtitle-text">Software Engineering Student  •  Backend Architecture  •  Mobile Explorer</text>
-  </g>
-
-  <!-- Floating Tech Stack Chips on the Right Side -->
-  <g transform="translate(560, 32)" filter="url(#shadow)">
-    <!-- Chip 1: PHP & Laravel -->
-    <g transform="translate(40, 0)">
-      <rect width="190" height="32" rx="16" fill="url(#badgeBg)" stroke="#F43F5E" stroke-width="1" stroke-opacity="0.6"/>
-      <circle cx="18" cy="16" r="4" fill="#F43F5E"/>
-      <text x="32" y="21" class="chip-text">
-        <tspan class="code-symbol" fill="#F43F5E">&lt;/&gt; </tspan>PHP &amp; Laravel
-      </text>
+    <!-- Handle Pill -->
+    <g transform="translate(232, 41)">
+      <rect width="102" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="51" y="16" text-anchor="middle" class="handle">@rekis-0103</text>
     </g>
 
-    <!-- Chip 2: Flutter & Dart -->
-    <g transform="translate(0, 42)">
-      <rect width="175" height="32" rx="16" fill="url(#badgeBg)" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.6"/>
-      <circle cx="18" cy="16" r="4" fill="#38BDF8"/>
-      <text x="32" y="21" class="chip-text">
-        <tspan class="code-symbol" fill="#38BDF8">⚡ </tspan>Flutter &amp; Dart
-      </text>
-    </g>
+    <text x="0" y="94" class="role">Informatics Student at President University · Backend &amp; Full-Stack</text>
+    <text x="0" y="116" class="bio">Building backend services, server control planes, and full-stack web apps.</text>
 
-    <!-- Chip 3: MySQL & Databases -->
-    <g transform="translate(50, 84)">
-      <rect width="180" height="32" rx="16" fill="url(#badgeBg)" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.6"/>
-      <circle cx="18" cy="16" r="4" fill="#38BDF8"/>
-      <text x="32" y="21" class="chip-text">
-        <tspan class="code-symbol" fill="#38BDF8">🐬 </tspan>MySQL Database
-      </text>
+    <!-- Language Pills -->
+    <g transform="translate(0, 138)">
+      <g transform="translate(0, 0)">
+        <rect width="62" height="24" rx="6" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+        <circle cx="14" cy="12" r="3.5" fill="#00ADD8"/>
+        <text x="25" y="16" class="pill-text">Go</text>
+      </g>
+      <g transform="translate(70, 0)">
+        <rect width="102" height="24" rx="6" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+        <circle cx="14" cy="12" r="3.5" fill="#3178C6"/>
+        <text x="25" y="16" class="pill-text">TypeScript</text>
+      </g>
+      <g transform="translate(180, 0)">
+        <rect width="84" height="24" rx="6" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+        <circle cx="14" cy="12" r="3.5" fill="#FF2D20"/>
+        <text x="25" y="16" class="pill-text">Laravel</text>
+      </g>
+      <g transform="translate(272, 0)">
+        <rect width="82" height="24" rx="6" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+        <circle cx="14" cy="12" r="3.5" fill="#3776AB"/>
+        <text x="25" y="16" class="pill-text">Python</text>
+      </g>
+      <g transform="translate(362, 0)">
+        <rect width="82" height="24" rx="6" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+        <circle cx="14" cy="12" r="3.5" fill="#2496ED"/>
+        <text x="25" y="16" class="pill-text">Docker</text>
+      </g>
     </g>
+  </g>
+
+  <!-- Right Monogram & Meta -->
+  <g>
+    <rect x="776" y="36" width="64" height="64" rx="14" fill="#161B22" stroke="url(#markBorder)" stroke-width="1.2"/>
+    <text x="803" y="79" text-anchor="middle" class="monogram">R</text>
+    <circle cx="822" cy="77" r="3.5" fill="#38BDF8"/>
+
+    <text x="840" y="134" text-anchor="end" class="link-text">rekis.me/portfolio</text>
+    <text x="840" y="155" text-anchor="end" class="loc-text">Indonesia · UTC+7</text>
   </g>
 </svg>
